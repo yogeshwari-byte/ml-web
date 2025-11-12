@@ -1,0 +1,26 @@
+# Core Python libraries
+numpy
+pandas
+matplotlib
+seaborn
+
+# Machine Learning
+scikit-learn
+pickle-mixin
+
+# Geospatial and weather data
+geopy
+rasterio
+imdlib
+
+# Web App Interface
+streamlit
+
+# Google Colab / Drive (optional, safe to include)
+google-colab
+
+# Visualization (optional but useful)
+plotly
+
+# System utilities (optional)
+joblib
